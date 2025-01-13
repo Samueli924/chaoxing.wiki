@@ -1,3 +1,10 @@
+# Android平台App打包方法
+
+> 文章最早发布在
+>
+> [**盧瞳小站**](https://www.1think2program.cn/posts/python%E9%A1%B9%E7%9B%AE%E6%89%93%E5%8C%85android/)
+> ***@Author 盧瞳***
+
 ## 内容概述
 
 这篇文章用来记录我自己在Android上折腾Python后的一点小小心得，大致包含前置理论，相关工具使用介绍，以及最后一些打包实例，三个部分。
